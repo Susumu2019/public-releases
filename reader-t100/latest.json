@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "build": 0,
-  "url": "https://raw.githubusercontent.com/Susumu2019/public-releases/main/reader-t100/0.9.8/firmware.bin",
-  "size": 2040464,
-  "sha256": "7dfa3fdc9e802f1eb414a2ac7d7306e1ed78f4a8298d3a919edde698b9a80938"
+  "url": "https://raw.githubusercontent.com/Susumu2019/public-releases/main/reader-t100/0.9.9/firmware.bin",
+  "size": 2040736,
+  "sha256": "e2fe9afd9db469c7d5db16ace29d2bb4941b6f96e60774230015757e6509518d"
 }
