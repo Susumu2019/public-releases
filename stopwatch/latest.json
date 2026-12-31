@@ -1,7 +1,7 @@
 {
-  "version": "0.7.16",
+  "version": "0.7.17",
   "build": 0,
-  "url": "https://raw.githubusercontent.com/Susumu2019/public-releases/main/stopwatch/0.7.16/firmware.bin",
-  "size": 5080880,
-  "sha256": "d7c88fd4cdb40ce9abab18294bb37ac32ac6360a804f65073e8872b6be9bc334"
+  "url": "https://raw.githubusercontent.com/Susumu2019/public-releases/main/stopwatch/0.7.17/firmware.bin",
+  "size": 5086176,
+  "sha256": "09ce8354b8fd2606b64d5eabf86bc5f33aa987ddf13bea34cfb845f3f776572f"
 }
